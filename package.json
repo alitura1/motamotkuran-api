@@ -1,0 +1,13 @@
+{
+  "name": "quran-upload-script",
+  "version": "1.0.0",
+  "description": "Tüm Kuran ayetlerini motamot çevirip API'ye yükler",
+  "type": "module",
+  "scripts": {
+    "start": "node upload.js",
+    "resume": "node upload.js --resume"
+  },
+  "dependencies": {
+    "node-fetch": "^3.3.2"
+  }
+}
